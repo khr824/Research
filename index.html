@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualitative Research in Applied Linguistics</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Academic Navy */
+            --secondary-color: #3498db; /* Accent Blue */
+            --accent-color: #e67e22; /* Highlight Orange */
+            --bg-color: #ecf0f1;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --text-light: #7f8c8d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #34495e);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header h2 {
+            font-weight: 300;
+            font-size: 1.2rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .instruction-box {
+            background-color: #fff;
+            border-left: 5px solid var(--accent-color);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .slide-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+
+        .slide-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .card-header {
+            background-color: #f8f9fa;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .situation-number {
+            font-weight: bold;
+            color: var(--text-light);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .situation-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .card-content {
+            padding: 2rem;
+        }
+
+        .situation-text {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            color: #444;
+        }
+
+        .reveal-btn {
+            background-color: transparent;
+            border: 2px solid var(--secondary-color);
+            color: var(--secondary-color);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            outline: none;
+        }
+
+        .reveal-btn:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .objective-box {
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background-color: #e8f4fc;
+            border-radius: 6px;
+            border: 1px solid #bce0fd;
+            display: none; /* Hidden by default */
+            animation: fadeIn 0.5s ease;
+        }
+
+        .objective-box h4 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .objective-box p {
+            margin-bottom: 0;
+            font-style: italic;
+            color: #2c3e50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 2rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .card-header { flex-direction: column; align-items: flex-start; }
+            .situation-title { margin-top: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Applied Linguistics Research</h1>
+        <h2>Qualitative Objective Identification Workshop</h2>
+    </header>
+
+    <div class="container">
+        
+        <div class="instruction-box">
+            <strong>Instruction:</strong> Read each situation below. Based on the context, identify a potential qualitative research objective that would help you understand the "why" or "how" behind the phenomenon. Click the button to reveal a sample objective.
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 01</span>
+                <span class="situation-title">The "Silent" Writer</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">In an intermediate EFL class, there is a student named Elena who consistently scores the highest on written grammar tests and essays. However, during speaking activities or group discussions, she freezes, avoids eye contact, and rarely utters more than one-word answers. She appears physically uncomfortable when called upon.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To explore the underlying factors contributing to foreign language anxiety in high-proficiency learners and understand how it affects their willingness to communicate in oral contexts.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 02</span>
+                <span class="situation-title">The "Paper" Communicator</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Mr. Chen creates lesson plans that are strictly based on Communicative Language Teaching (CLT). He believes he is teaching communicatively. However, an observer notes that during actual class time, Mr. Chen spends 80% of the time explaining grammar rules on the whiteboard while students take notes in silence.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To investigate the disconnect between a teacher’s stated pedagogical beliefs regarding communicative teaching and their actual classroom practices.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 03</span>
+                <span class="situation-title">The Heritage Learner's Resistance</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Carlos grew up speaking Spanish at home with his grandmother. He enrolls in a "Spanish for Native Speakers" course. While he speaks fluently, he frequently clashes with the teacher regarding spelling rules and formal grammar, often saying, "That's not how real people speak," and refuses to complete literacy assignments.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To examine how heritage language learners construct their linguistic identity and how this identity influences their attitudes toward formal literacy instruction.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 04</span>
+                <span class="situation-title">The Study Abroad Paradox</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">A group of university students returns from a semester abroad in France. Standardized pre- and post-tests show their vocabulary and grammar scores did not improve significantly. However, the students report feeling like "totally different speakers" and are now seeking out French media and friends voluntarily.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To describe the qualitative shifts in learner autonomy and self-confidence that occur during study abroad, beyond measurable linguistic gains.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 05</span>
+                <span class="situation-title">Technology "Misuse"</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">A school district invests in high-end tablets for a 10th-grade ESL class to promote "gamified learning." The teacher notices that while students are using the apps, they aren't competing for points as intended. Instead, they are using the chat function within the app to codeswitch and help each other translate the content into their L1s.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To analyze how students adapt and appropriate language learning technology to serve their own social and collaborative needs in the classroom.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 06</span>
+                <span class="situation-title">The Non-Native Identity Crisis</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Maria is a highly qualified English teacher in Japan. Despite having a near-native accent and a Master’s degree in TESOL, she constantly apologizes to her students for "not being a native speaker" and defers to the assistant language teacher (who has no teaching degree) for all questions related to culture or "correct" usage.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To investigate the impact of "native-speakerism" ideologies on the professional self-efficacy and identity construction of non-native English speaking teachers (NNESTs).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 07</span>
+                <span class="situation-title">Feedback Fatigue</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Professor Davis spends hours providing detailed, color-coded corrective feedback on his students' writing assignments. He notices that for the next assignment, students commit the exact same errors again. When asked, students admit they only look at the grade at the bottom of the page.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To explore student perceptions of written corrective feedback and identify the barriers that prevent them from engaging with teacher corrections.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 08</span>
+                <span class="situation-title">Group Work Friction</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">In a multicultural ESL classroom, the teacher frequently assigns group projects. She notices that students from certain cultural backgrounds consistently take charge and talk over others, while students from other backgrounds withdraw completely. The withdrawn students later complain privately that the group work is "useless."</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To understand how cultural communication norms and power dynamics influence interaction patterns during collaborative group tasks in a multicultural classroom.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 09</span>
+                <span class="situation-title">The Motivation Drop</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Ahmed was the most enthusiastic student in Level 1. He loved the games and role-plays. Now in Level 2, the curriculum has shifted to focus heavily on academic reading and standardized test preparation. Ahmed has started arriving late, missing homework, and seems disengaged.</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To investigate the factors leading to demotivation among adult learners when transitioning from communicative to academic-focused language curricula.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-card">
+            <div class="card-header">
+                <span class="situation-number">Situation 10</span>
+                <span class="situation-title">The "Good" Memorizer</span>
+            </div>
+            <div class="card-content">
+                <p class="situation-text">Sujin has memorized the entire dictionary of required vocabulary for the semester. She can translate any word instantly. However, when asked to write a paragraph using those words, she struggles to put them together in a sentence or uses them in the wrong context (e.g., using "heavy" to describe rain in a way that sounds unnatural).</p>
+                <button class="reveal-btn" onclick="toggleObjective(this)">Reveal Research Objective</button>
+                <div class="objective-box">
+                    <h4>Potential Objective</h4>
+                    <p>To explore the learning strategies employed by students who prioritize rote memorization and how these strategies support or hinder the development of pragmatic competence.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Applied Linguistics Department | Semester 1 | Research Methodology</p>
+    </footer>
+
+    <script>
+        function toggleObjective(button) {
+            var content = button.nextElementSibling;
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                button.innerHTML = "Reveal Research Objective";
+                button.style.backgroundColor = "transparent";
+                button.style.color = "#3498db";
+            } else {
+                content.style.display = "block";
+                button.innerHTML = "Hide Research Objective";
+                button.style.backgroundColor = "#3498db";
+                button.style.color = "white";
+            }
+        }
+    </script>
+</body>
+</html>
